@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2025-10-20",
+    "revenue_usd": 36.96,
+    "ad_cost_usd": 220.0,
+    "roas": 0.168,
+    "roas_7d_avg": 0.168,
+    "anomaly": false
+  },
+  {
+    "date": "2025-10-21",
+    "revenue_usd": 2.99,
+    "ad_cost_usd": 300.0,
+    "roas": 0.009966666666666667,
+    "roas_7d_avg": 0.08898333333333334,
+    "anomaly": true
+  }
+]

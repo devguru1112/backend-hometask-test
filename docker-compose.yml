@@ -1,0 +1,27 @@
+services:
+  web:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - DATA_DIR=/app/data
+      - DATABASE_URL=sqlite:////app/data/app.db  # Use SQLite for testing
+      - JWT_SECRET=test_secret
+      - JWT_TTL_MIN=120
+    ports:
+      - "8000:8000"
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+  # Test service to run tests using pytest
+  test:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - DATA_DIR=/app/data
+      - DATABASE_URL=sqlite:////app/data/app.db  # Use SQLite for tests
+      - JWT_SECRET=test_secret
+      - JWT_TTL_MIN=120
+    command: ["pytest", "--maxfail=1", "--disable-warnings", "-q"]
+    depends_on:
+      - web  # Ensures the app container is up before tests are run

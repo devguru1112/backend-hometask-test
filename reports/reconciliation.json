@@ -1,0 +1,178 @@
+[
+  {
+    "receipt_id": "RCP-3200",
+    "status": "matched",
+    "raw_time": "2025-10-20 12:00:00+00:00",
+    "confirmed_time": "2025-10-20 12:00:00+00:00",
+    "raw_revenue": 1.99,
+    "confirmed_revenue": 1.99
+  },
+  {
+    "receipt_id": "RCP-2000",
+    "status": "matched",
+    "raw_time": "2025-10-20 09:00:00+00:00",
+    "confirmed_time": "2025-10-20 09:00:00+00:00",
+    "raw_revenue": 4.99,
+    "confirmed_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-3100",
+    "status": "matched",
+    "raw_time": "2025-10-20 10:30:00+00:00",
+    "confirmed_time": "2025-10-20 10:30:00+00:00",
+    "raw_revenue": 9.99,
+    "confirmed_revenue": 9.99
+  },
+  {
+    "receipt_id": "RCP-3000",
+    "status": "matched",
+    "raw_time": "2025-10-20 10:00:00+00:00",
+    "confirmed_time": "2025-10-20 10:00:00+00:00",
+    "raw_revenue": 19.99,
+    "confirmed_revenue": 19.99
+  },
+  {
+    "receipt_id": "RCP-1002",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:21:00+00:00",
+    "raw_revenue": 1.99
+  },
+  {
+    "receipt_id": "RCP-1006",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:04:00+00:00",
+    "raw_revenue": 0.99
+  },
+  {
+    "receipt_id": "RCP-1010",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:38:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1016",
+    "status": "af_only",
+    "raw_time": "2025-10-20 11:40:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1004",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:39:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1014",
+    "status": "af_only",
+    "raw_time": "2025-10-20 10:19:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1013",
+    "status": "af_only",
+    "raw_time": "2025-10-20 10:16:00+00:00",
+    "raw_revenue": 1.99
+  },
+  {
+    "receipt_id": "RCP-1015",
+    "status": "af_only",
+    "raw_time": "2025-10-20 11:20:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1009",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:31:00+00:00",
+    "raw_revenue": 19.99
+  },
+  {
+    "receipt_id": "RCP-1008",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:19:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1003",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:26:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1001",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:15:00+00:00",
+    "raw_revenue": 0.99
+  },
+  {
+    "receipt_id": "RCP-1007",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:09:00+00:00",
+    "raw_revenue": 9.99
+  },
+  {
+    "receipt_id": "BADREC-1",
+    "status": "af_only",
+    "raw_time": "2025-10-20 11:00:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1019",
+    "status": "af_only",
+    "raw_time": "2025-10-21 08:10:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": "RCP-1020",
+    "status": "af_only",
+    "raw_time": "2025-10-21 08:20:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1011",
+    "status": "af_only",
+    "raw_time": "2025-10-20 09:52:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1021",
+    "status": "af_only",
+    "raw_time": "2025-10-21 08:30:00+00:00",
+    "raw_revenue": 9.99
+  },
+  {
+    "receipt_id": "RCP-1022",
+    "status": "af_only",
+    "raw_time": "2025-10-21 08:40:00+00:00",
+    "raw_revenue": 2.99
+  },
+  {
+    "receipt_id": "RCP-1018",
+    "status": "af_only",
+    "raw_time": "2025-10-21 08:00:00+00:00",
+    "raw_revenue": 9.99
+  },
+  {
+    "receipt_id": "RCP-1005",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:53:00+00:00",
+    "raw_revenue": 1.99
+  },
+  {
+    "receipt_id": "RCP-1000",
+    "status": "af_only",
+    "raw_time": "2025-10-20 08:00:00+00:00",
+    "raw_revenue": 9.99
+  },
+  {
+    "receipt_id": "RCP-1012",
+    "status": "af_only",
+    "raw_time": "2025-10-20 10:05:00+00:00",
+    "raw_revenue": 4.99
+  },
+  {
+    "receipt_id": null,
+    "status": "confirmed_only",
+    "confirmed_time": "2025-10-21 08:10:00+00:00",
+    "confirmed_revenue": 2.99
+  }
+]
